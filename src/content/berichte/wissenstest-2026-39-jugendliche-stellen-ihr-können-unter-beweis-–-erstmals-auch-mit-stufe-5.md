@@ -1,0 +1,38 @@
+---
+titel: "Wissenstest 2026: 39 Jugendliche stellen ihr Können unter Beweis –
+  erstmals auch mit Stufe 5"
+datum: 2026-11-30
+entwurf: true
+keinPush: false
+veroeffentlicht: 2026-11-30T20:15
+ressort: Jugend
+titelbildEinpassen: false
+kurz: Erfolgreiche Abnahme in der Hauptfeuerwache Weiden – alle Teilnehmer bestehen
+---
+Am Samstag, den 21. November 2026, stand für die Jugendfeuerwehren aus dem Stadtgebiet Weiden wieder ein wichtiger Termin im Kalender: In der Hauptfeuerwache Weiden fand die diesjährige Abnahme des Wissenstests statt. Insgesamt 39 Jugendliche aus den Feuerwehren Weiden, Rothenstadt, Muglhof und Mallersricht stellten sich dabei den verschiedenen Prüfungsstufen. Begleitet wurden sie von zehn Jugendwarten und Betreuern.
+
+Das diesjährige Schwerpunktthema lautete „Umgang mit Schläuchen, Armaturen und Leinen“. Hierbei waren sowohl theoretisches Wissen als auch das Verständnis für den praktischen Einsatz der feuerwehrtechnischen Ausrüstung gefragt. Die Jugendlichen konnten zeigen, dass sie sich intensiv vorbereitet hatten und die vermittelten Inhalte sicher beherrschen.
+
+Besonders erfreulich war in diesem Jahr eine Neuerung beim Wissenstest: Erstmals wurde auch die Stufe 5 abgenommen. Diese wurde durch die Jugendfeuerwehr Bayern neu eingeführt. Damit stehen den Jugendlichen nun insgesamt sechs Stufen zur Verfügung, in denen sie ihr Wissen kontinuierlich erweitern und ihre Kenntnisse unter Beweis stellen können.
+
+Die Begrüßung der Teilnehmer übernahm der stellvertretende Stadtjugendwart Moritz Reindl. Er vertrat den erkrankten Stadtjugendwart Jakob Grajer und hieß die Jugendlichen sowie ihre Betreuer herzlich willkommen.
+
+Im Anschluss richtete Stadtbrandinspektor Ludwig Grasser seine Grußworte an die Anwesenden. Dabei würdigte er das Engagement der Jugendlichen und die wichtige Arbeit der Jugendwarte und Betreuer. Im Rahmen der Veranstaltung übernahm er außerdem die feierliche Verleihung der erworbenen Wissenstestabzeichen.
+
+Die Ergebnisse konnten sich sehen lassen:
+
+● 5 Jugendliche erreichten die Stufe 1.
+
+● 14 Jugendliche absolvierten erfolgreich die Stufe 2.
+
+● 11 Jugendliche bestanden die Stufe 3.
+
+● 8 Jugendliche meisterten die Stufe 4.
+
+● 1 Jugendlicher legte erfolgreich die neue Stufe 5 ab.
+
+Das Ergebnis spricht für sich: Alle 39 angetretenen Jugendlichen haben den Wissenstest erfolgreich bestanden! Ein großartiger Erfolg, auf den die Teilnehmerinnen und Teilnehmer mit Recht stolz sein können.
+
+Ein besonderer Dank gilt allen Jugendwarten und Betreuern, die mit viel Zeit, Engagement und Einsatzbereitschaft die Jugendlichen auf den Wissenstest vorbereitet haben. Ebenso bedanken wir uns bei allen Helfern, die zur Organisation und Durchführung der Veranstaltung beigetragen haben.
+
+Herzlichen Glückwunsch an alle Jugendlichen zur bestandenen Prüfung! Ihr habt einmal mehr gezeigt, dass die Nachwuchsarbeit der Feuerwehren im Stadtgebiet Weiden mit viel Motivation, Teamgeist und Fachwissen gelebt wird. Weiter so!
