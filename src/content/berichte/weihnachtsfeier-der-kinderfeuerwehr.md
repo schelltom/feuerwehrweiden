@@ -1,9 +1,9 @@
 ---
 titel: Weihnachtsfeier der Kinderfeuerwehr
 datum: 2026-11-30
-entwurf: true
+entwurf: false
 keinPush: false
-veroeffentlicht: 2026-11-30T21:15
+veroeffentlicht: 2026-11-30T21:25
 ressort: Kinderfeuerwehr
 titelbild: /bilder/berichte/2026/weihnachtsfeier-der-kinderfeuerwehr/94246618-3b14-4581-b90b-eace8b317c3c.jpeg
 titelbildEinpassen: false
@@ -34,4 +34,4 @@ Wir bedanken uns bei allen Kindern, Eltern und Helfern für das schöne gemeinsa
 
 Wir wünschen allen eine besinnliche Adventszeit, ein frohes Weihnachtsfest und einen guten Start ins neue Jahr 2027!
 
-Euer Kinderfeuerwehrteam 🚒👨‍🚒
+Euer Kinderfeuerwehrteam
