@@ -5,9 +5,16 @@ entwurf: true
 keinPush: false
 veroeffentlicht: 2026-11-30T21:15
 ressort: Kinderfeuerwehr
+titelbild: /bilder/berichte/2026/weihnachtsfeier-der-kinderfeuerwehr/94246618-3b14-4581-b90b-eace8b317c3c.jpeg
 titelbildEinpassen: false
+galerie:
+  - bild: /bilder/berichte/2026/weihnachtsfeier-der-kinderfeuerwehr/2ff351c1-f510-43b5-ac97-aaf51d15afef.jpeg
+  - bild: /bilder/berichte/2026/weihnachtsfeier-der-kinderfeuerwehr/57a4f614-3663-4a4b-b07e-0aeab349f6a2.jpeg
+  - bild: /bilder/berichte/2026/weihnachtsfeier-der-kinderfeuerwehr/b51c2244-9a21-4a25-a7bf-78fc43cadedb.jpeg
+  - bild: /bilder/berichte/2026/weihnachtsfeier-der-kinderfeuerwehr/77ebfd34-8283-4390-98f2-044a4492663c.jpeg
+  - bild: /bilder/berichte/2026/weihnachtsfeier-der-kinderfeuerwehr/1fbc5ad5-909f-4fe3-b103-d8b2d7c94f95.jpeg
 ---
-Am vergangenen Samstag fand in gemütlicher vorweihnachtlicher Atmosphäre unsere dies-jährige Weihnachtsfeier der Kinderfeuerwehr statt.
+Am vergangenen Samstag fand in gemütlicher vorweihnachtlicher Atmosphäre unsere diesjährige Weihnachtsfeier der Kinderfeuerwehr statt.
 
 Gemeinsam mit ihren Eltern verbrachten die Kinder einen schönen Nachmittag, der ganz im Zeichen der Gemeinschaft und der Vorfreude auf Weihnachten stand. 
 
