@@ -2,9 +2,9 @@
 titel: "Wissenstest 2026: 39 Jugendliche stellen ihr Können unter Beweis –
   erstmals auch mit Stufe 5"
 datum: 2026-11-30
-entwurf: true
+entwurf: false
 keinPush: false
-veroeffentlicht: 2026-11-30T20:15
+veroeffentlicht: 2026-11-30T20:29
 ressort: Jugend
 titelbild: /bilder/berichte/2026/wissenstest-2026-39-jugendliche-stellen-ihr-können-unter-beweis-–-erstmals-auch-mit-stufe-5/fbfc480d-0580-4e05-956c-b3d14ec6e59b.jpeg
 titelbildEinpassen: false
