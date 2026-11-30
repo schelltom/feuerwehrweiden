@@ -8,7 +8,7 @@ veroeffentlicht: 2026-11-30T20:15
 ressort: Jugend
 titelbild: /bilder/berichte/2026/wissenstest-2026-39-jugendliche-stellen-ihr-können-unter-beweis-–-erstmals-auch-mit-stufe-5/fbfc480d-0580-4e05-956c-b3d14ec6e59b.jpeg
 titelbildEinpassen: false
-kurz: Erfolgreiche Abnahme in der Hauptfeuerwache Weiden – alle Teilnehmer bestehen
+kurz: Erfolgreiche Abnahme in der Hauptfeuerwache Weiden.
 galerie:
   - bild: /bilder/berichte/2026/wissenstest-2026-39-jugendliche-stellen-ihr-können-unter-beweis-–-erstmals-auch-mit-stufe-5/7213bf92-0947-4f81-bfec-263c640c3949.jpeg
   - bild: /bilder/berichte/2026/wissenstest-2026-39-jugendliche-stellen-ihr-können-unter-beweis-–-erstmals-auch-mit-stufe-5/02160697-5b6e-4de1-9cb2-246be5c346c6.jpeg
