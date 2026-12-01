@@ -18,18 +18,18 @@ galerie:
 ---
 Bei der Feuerwehr Weiden fand ein Atemschutzgrundlehrgang statt, an dem insgesamt neun Feuerwehrangehörige teilnahmen. Vier Teilnehmer kamen von der Feuerwehr Weiden, weitere fünf von der Feuerwehr Rothenstadt.
 
-Im Rahmen des Lehrgangs wurden den Teilnehmern sowohl die theoretischen Grundlagen als auch wichtige praktische Fähigkeiten für den Einsatz unter schwerem Atemschutz vermittelt. Neben dem Theorieunterricht stand vor allem die praxisnahe Ausbildung im Mittelpunkt.
+Im Rahmen des Lehrgangs wurden den Teilnehmern sowohl die theoretischen Grundlagen als auch wichtige praktische Fähigkeiten für den Einsatz vermittelt. Neben dem Theorieunterricht stand vor allem die praxisnahe Ausbildung im Mittelpunkt.
 
-Dabei erwarteten die angehenden Atemschutzgeräteträger verschiedene realitätsnahe Einsatzszenarien, bei denen sie ihr erlerntes Wissen unter Beweis stellen mussten. Auf dem Ausbildungsplan standen unter anderem ein Zimmerbrand und ein Kellerbrand. Hierbei galt es, unter schwerem Atemschutz und teilweise stark eingeschränkter Sicht vorzugehen, vermisste Personen zu suchen und die jeweiligen Einsatzaufgaben sicher und zielgerichtet abzuarbeiten.
+Dabei erwarteten die angehenden Atemschutzgeräteträger verschiedene realitätsnahe Einsatzszenarien, bei denen sie ihr erlerntes Wissen unter Beweis stellen mussten. Auf dem Ausbildungsplan standen unter anderem ein Zimmerbrand und ein Kellerbrand. Hierbei galt es, unter erschwerten Bedingungen und teilweise stark eingeschränkter Sicht vorzugehen, vermisste Personen zu suchen und die jeweiligen Einsatzaufgaben sicher und zielgerichtet abzuarbeiten.
 
-Ein weiterer Bestandteil der praktischen Ausbildung war die Rettung einer Person aus einer Grube. Dabei wurden die besonderen Anforderungen an die Menschenrettung unter Atemschutz sowie das koordinierte Vorgehen der Einsatzkräfte trainiert.
+Ein weiterer Bestandteil der praktischen Ausbildung war die Rettung einer Person aus einer Grube. Dabei wurden die besonderen Anforderungen an die Menschenrettung sowie das koordinierte Vorgehen der Einsatzkräfte trainiert.
 
-Auch das wichtige Thema Atemschutznotfall kam nicht zu kurz. Die Teilnehmer beschäftigten sich mit dem richtigen Verhalten in einer solchen Gefahrensituation und übten Maßnahmen zur Rettung eines verunfallten Atemschutzgeräteträgers. Gerade in solchen Situationen sind ein schnelles, strukturiertes und sicheres Handeln sowie eine gute Zusammenarbeit innerhalb des Trupps entscheidend.
+Auch das wichtige Thema Atemschutznotfall kam nicht zu kurz. Die Teilnehmer beschäftigten sich mit dem richtigen Verhalten in einer solchen Gefahrensituation und übten Maßnahmen zur Rettung eines verunfallten Kameraden. Gerade in solchen Situationen sind schnelles, strukturiertes und sicheres Handeln sowie eine gute Zusammenarbeit innerhalb des Trupps entscheidend.
 
 Ergänzt wurde die Ausbildung durch die Einweisung und praktische Handhabung der Wärmebildkamera (WBK). Die Teilnehmer lernten deren Einsatzmöglichkeiten kennen und übten den gezielten Umgang mit dem Gerät, das insbesondere bei der Personensuche und der Orientierung in verrauchten Bereichen eine wichtige Unterstützung darstellt.
 
-Der Atemschutzgrundlehrgang bildet eine wichtige Grundlage für die zukünftige Tätigkeit als Atemschutzgeräteträger. Die Ausbildung verlangt von den Teilnehmern nicht nur körperliche Fitness, sondern auch technisches Verständnis, Teamfähigkeit und besonnenes Handeln in anspruchsvollen Einsatzsituationen.
+Der Atemschutzgrundlehrgang bildet eine wichtige Grundlage für die zukünftige Tätigkeit im Einsatzdienst. Die Ausbildung verlangt von den Teilnehmern nicht nur körperliche Fitness, sondern auch technisches Verständnis, Teamfähigkeit und besonnenes Handeln in anspruchsvollen Einsatzsituationen.
 
-Mit dem erfolgreichen Abschluss des Lehrgangs sind die neun Feuerwehrangehörigen einen wichtigen Schritt in ihrer feuerwehrtechnischen Ausbildung weitergekommen und auf die besonderen Herausforderungen zukünftiger Einsätze unter schwerem Atemschutz vorbereitet.
+Mit dem erfolgreichen Abschluss des Lehrgangs sind die neun Feuerwehrangehörigen einen wichtigen Schritt in ihrer feuerwehrtechnischen Ausbildung weitergekommen und auf die besonderen Herausforderungen zukünftiger Einsätze vorbereitet.
 
 Ein herzlicher Dank gilt dem Ausbilderteam um Klaus Heimann sowie Stefan Hirmer und Christian Hanauer für die engagierte Durchführung und die abwechslungsreiche Gestaltung des Lehrgangs. Den neun Teilnehmern wünschen wir für ihre zukünftigen Einsätze stets eine gesunde Rückkehr von allen Einsätzen.
