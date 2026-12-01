@@ -8,7 +8,7 @@ veroeffentlicht: 2026-12-01T20:32
 ressort: Feuerwehr
 titelbild: /bilder/berichte/2026/atemschutzgrundlehrgang-bei-der-feuerwehr-weiden-neun-feuerwehrangehörige-fit-für-den-einsatz-unter-schwerem-atemschutz/a29233c5-ce2d-4429-bd57-ce908ccffdda.jpeg
 titelbildEinpassen: false
-kurz: Praxisnahe Ausbildung unter schwerem Atemschutz bei der Feuerwehr Weiden
+kurz: Praxisnahe Ausbildung mit realistischen Einsatzszenarien
 galerie:
   - bild: /bilder/berichte/2026/atemschutzgrundlehrgang-bei-der-feuerwehr-weiden-neun-feuerwehrangehörige-fit-für-den-einsatz-unter-schwerem-atemschutz/bc44ba60-e30c-4d00-9de3-9e9326eb50ed.jpeg
   - bild: /bilder/berichte/2026/atemschutzgrundlehrgang-bei-der-feuerwehr-weiden-neun-feuerwehrangehörige-fit-für-den-einsatz-unter-schwerem-atemschutz/ce25c144-aefd-4898-9397-bf5cb6fc9271.jpeg
