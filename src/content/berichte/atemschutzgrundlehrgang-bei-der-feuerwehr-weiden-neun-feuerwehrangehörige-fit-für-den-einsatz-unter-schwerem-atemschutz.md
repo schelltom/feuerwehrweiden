@@ -9,6 +9,12 @@ ressort: Feuerwehr
 titelbild: /bilder/berichte/2026/atemschutzgrundlehrgang-bei-der-feuerwehr-weiden-neun-feuerwehrangehörige-fit-für-den-einsatz-unter-schwerem-atemschutz/a29233c5-ce2d-4429-bd57-ce908ccffdda.jpeg
 titelbildEinpassen: false
 kurz: Praxisnahe Ausbildung unter schwerem Atemschutz bei der Feuerwehr Weiden
+galerie:
+  - bild: /bilder/berichte/2026/atemschutzgrundlehrgang-bei-der-feuerwehr-weiden-neun-feuerwehrangehörige-fit-für-den-einsatz-unter-schwerem-atemschutz/bc44ba60-e30c-4d00-9de3-9e9326eb50ed.jpeg
+  - bild: /bilder/berichte/2026/atemschutzgrundlehrgang-bei-der-feuerwehr-weiden-neun-feuerwehrangehörige-fit-für-den-einsatz-unter-schwerem-atemschutz/ce25c144-aefd-4898-9397-bf5cb6fc9271.jpeg
+  - bild: /bilder/berichte/2026/atemschutzgrundlehrgang-bei-der-feuerwehr-weiden-neun-feuerwehrangehörige-fit-für-den-einsatz-unter-schwerem-atemschutz/47e79feb-0b15-4bc5-9c71-ae4376f1ac60.jpeg
+  - bild: /bilder/berichte/2026/atemschutzgrundlehrgang-bei-der-feuerwehr-weiden-neun-feuerwehrangehörige-fit-für-den-einsatz-unter-schwerem-atemschutz/67a1d8ac-51b2-49d5-bc29-d649f625bee8.jpeg
+  - bild: /bilder/berichte/2026/atemschutzgrundlehrgang-bei-der-feuerwehr-weiden-neun-feuerwehrangehörige-fit-für-den-einsatz-unter-schwerem-atemschutz/f1e99ba7-1ddf-4be0-b9e6-255d7b174e97.jpeg
 ---
 Bei der Feuerwehr Weiden fand ein Atemschutzgrundlehrgang statt, an dem insgesamt neun Feuerwehrangehörige teilnahmen. Vier Teilnehmer kamen von der Feuerwehr Weiden, weitere fünf von der Feuerwehr Rothenstadt.
 
