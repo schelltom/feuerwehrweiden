@@ -1,10 +1,10 @@
 ---
 titel: "Atemschutzgrundlehrgang bei der Feuerwehr Weiden: Neun
   Feuerwehrangehörige fit für den Einsatz unter schwerem Atemschutz"
-datum: 2026-12-01
-entwurf: true
+datum: 2026-12-02
+entwurf: false
 keinPush: false
-veroeffentlicht: 2026-12-01T20:32
+veroeffentlicht: 2026-12-02T07:44
 ressort: Feuerwehr
 titelbild: /bilder/berichte/2026/atemschutzgrundlehrgang-bei-der-feuerwehr-weiden-neun-feuerwehrangehörige-fit-für-den-einsatz-unter-schwerem-atemschutz/a29233c5-ce2d-4429-bd57-ce908ccffdda.jpeg
 titelbildEinpassen: false
