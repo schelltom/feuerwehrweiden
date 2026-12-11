@@ -6,7 +6,7 @@ masken: 0
 flaschen: 0
 hinweis: ""
 abholbereit: false
-abgeholt: false
+abgeholt: true
 abholbereitSeit: 2026-12-11T07:33
 benachrichtigt: false
 ---
