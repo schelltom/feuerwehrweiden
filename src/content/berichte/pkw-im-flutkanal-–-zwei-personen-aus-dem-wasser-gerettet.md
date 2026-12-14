@@ -8,7 +8,9 @@ ressort: Einsatzdienst
 titelbild: /bilder/berichte/2026/pkw-im-flutkanal-–-zwei-personen-aus-dem-wasser-gerettet/90ad4971-8b82-4b64-b050-07cb8d140959.png
 titelbildEinpassen: false
 galerie:
-  - bild: /bilder/berichte/2026/pkw-im-flutkanal-–-zwei-personen-aus-dem-wasser-gerettet/90ad4971-8b82-4b64-b050-07cb8d140959.png
+  - bild: /bilder/berichte/2026/pkw-im-flutkanal-–-zwei-personen-aus-dem-wasser-gerettet/6d306436-05e3-4c97-970c-5117e526f97e.png
+  - bild: /bilder/berichte/2026/pkw-im-flutkanal-–-zwei-personen-aus-dem-wasser-gerettet/c57b3296-5a06-493c-b0fd-992dba91116a.png
+  - bild: /bilder/berichte/2026/pkw-im-flutkanal-–-zwei-personen-aus-dem-wasser-gerettet/23ad1882-09c3-447e-8bed-c887f406665d.png
 ---
 Am Sonntag, den 13.12., wurden wir um 16:10 Uhr durch die Integrierte Leitstelle mit dem Einsatzstichwort „THL Wasser – Wasserrettung, 2–3 Personen in Wassernot“ in Richtung Hammerweg alarmiert.
 
