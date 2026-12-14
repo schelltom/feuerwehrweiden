@@ -3,7 +3,7 @@ titel: PKW im Flutkanal – Zwei Personen aus dem Wasser gerettet
 datum: 2026-12-14
 entwurf: true
 keinPush: false
-veroeffentlicht: 2026-12-14T11:59
+veroeffentlicht: 2026-12-14T14:54
 ressort: Einsatzdienst
 titelbild: /bilder/berichte/2026/pkw-im-flutkanal-–-zwei-personen-aus-dem-wasser-gerettet/90ad4971-8b82-4b64-b050-07cb8d140959.png
 titelbildEinpassen: false
@@ -24,7 +24,7 @@ Zur Unterstützung des Abschleppdienstes wurde die Einsatzstelle durch zwei unse
 
 Von der Feuerwehr Weiden waren insgesamt sechs Fahrzeuge mit 19 Einsatzkräften vor Ort. Unterstützung kam außerdem aus dem Landkreis Neustadt an der Waldnaab: Die Feuerwehr Neustadt/WN war mit zwei Fahrzeugen sowie einem Anhänger mit Flachwasserschubbooten im Einsatz.
 
-Aufgrund der besonderen Einsatzlage waren zudem zahlreiche Kräfte des Rettungsdienstes sowie der Wasserwacht an der Einsatzstelle.
+Aufgrund der besonderen Einsatzlage waren zudem zahlreiche Kräfte des Rettungsdienstes sowie der Wasserwacht an der Einsatzstelle.  Auch der Rettungshubschrauber Christoph 80 war vor Ort.
 
 Zum Unfallhergang können seitens der Feuerwehr keine Angaben gemacht werden. Die Polizei war ebenfalls vor Ort und übernimmt die weiteren Ermittlungen.
 
