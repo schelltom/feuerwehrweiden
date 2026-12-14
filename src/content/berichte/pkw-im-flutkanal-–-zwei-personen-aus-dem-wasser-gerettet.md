@@ -1,9 +1,9 @@
 ---
 titel: PKW im Flutkanal – Zwei Personen aus dem Wasser gerettet
 datum: 2026-12-14
-entwurf: true
+entwurf: false
 keinPush: false
-veroeffentlicht: 2026-12-14T14:54
+veroeffentlicht: 2026-12-14T14:59
 ressort: Einsatzdienst
 titelbild: /bilder/berichte/2026/pkw-im-flutkanal-–-zwei-personen-aus-dem-wasser-gerettet/90ad4971-8b82-4b64-b050-07cb8d140959.png
 titelbildEinpassen: false
