@@ -29,7 +29,7 @@ Das Silberne Ehrenkreuz des Freistaates Bayern für 25jährige Dienstzeit erhiel
 
 Als Höhepunkt der Ehrungen wurden unter großem Applaus Thomas Huber für 40jährige Dienstzeit mit dem Bayerischen Feuerwehr-Ehrenzeichen in Gold ausgezeichnet.
 
-Zudem erhielt Konrad Kaus das Ehrenabzeichen des Deutschen Feuerwehrverbandes für 60jährige Mitgliedschaft in der Feuerwehr.
+Zudem erhielt Konrad Kraus das Ehrenabzeichen des Deutschen Feuerwehrverbandes für 60jährige Mitgliedschaft in der Feuerwehr.
 
 Bei der Verlosung unter den Einsatz- und Übungsbesten konnten die Kameraden Alexander Kraus und Wolfgang Seider je einen Freiplatz für eine Woche Urlaub im Feuerwehrheim Bay. Gmain gewinnen.
 
