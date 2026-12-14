@@ -1,5 +1,6 @@
 ---
 import SkylineWeiden from './SkylineWeiden.astro';
+import Schneetreiben from './Schneetreiben.astro';
 
 interface Props {
   ticker?: { wann: Date; datum: string; zeit: string; stichwort: string }[];
@@ -33,6 +34,7 @@ const folien = [
   }
   <div class="duster"></div>
   <div class="glut"></div>
+  <Schneetreiben />
   <div class="inhalt">
     <div class="wrap">
       <div class="heroskyline" aria-hidden="true"><SkylineWeiden /></div>
@@ -42,6 +44,38 @@ const folien = [
         <span><b>365 Tage.</b></span>
         <span class="sicherheit"><b>Für Ihre Sicherheit.</b></span>
       </h1>
+      <h1 class="display weihnacht">
+        <span class="klein"><b>Wir wünschen allen Bürgerinnen und Bürgern</b></span>
+        <span class="gross"><b>ein frohes, besinnliches</b></span>
+        <span class="gross"><b>Weihnachtsfest</b></span>
+        <span class="sicherheit"><b>sowie erholsame Feiertage und einen guten Rutsch ins neue Jahr <em class="jahr"></em></b></span>
+      </h1>
+      <h1 class="display weihnacht neujahrsgruss">
+        <span class="klein"><b>Wir wünschen allen Bürgerinnen und Bürgern</b></span>
+        <span class="gross"><b>ein gutes und gesundes</b></span>
+        <span class="sicherheit"><b>Jahr <em class="jahr"></em></b></span>
+      </h1>
+      {/* Weihnachtsgruß jedes Jahr vom 20.12. bis einschl. 5.1.,
+          ab dem 1.1. mit Neujahrsgruß.
+          Testen: ?weihnachten=1 bzw. 0, oder ein Datum vorgeben mit ?datum=2027-12-31
+          Inline, damit beim Laden nicht kurz die andere Überschrift aufblitzt. */}
+      <script is:inline>
+        (() => {
+          const p = new URLSearchParams(location.search);
+          const test = p.get('weihnachten');
+          const jetzt = p.get('datum') ? new Date(p.get('datum') + 'T12:00') : new Date();
+          const monat = jetzt.getMonth(); // 0 = Januar, 11 = Dezember
+          const tag = jetzt.getDate();
+          const an = test ? test === '1' : (monat === 11 && tag >= 20) || (monat === 0 && tag <= 5);
+          /* Das neue Jahr: im Dezember das kommende, im Januar das gerade begonnene */
+          const jahr = jetzt.getFullYear() + (monat === 0 ? 0 : 1) + '.';
+          document.querySelectorAll('#start .jahr').forEach((el) => (el.textContent = jahr));
+          if (!an) return;
+          const start = document.getElementById('start');
+          start.classList.add('festtage');
+          if (monat === 0) start.classList.add('neujahr');
+        })();
+      </script>
       <p class="sub">Herzlich Willkommen bei der Freiwilligen Feuerwehr Weiden i. d. OPf.</p>
       <div class="cta">
         <a class="btn btn-rot" href="/fuhrpark/">Unsere Fahrzeuge</a>
@@ -181,7 +215,9 @@ const folien = [
     ];
     const test = new URLSearchParams(location.search).get('licht');
     const idx = ['rot', 'gelb', 'weiss', 'blau'].indexOf(test ?? '');
-    const wahl = farben[idx >= 0 ? idx : Math.floor(Math.random() * farben.length)];
+    /* Weihnachtsgruß: ohne Blau (letzter Eintrag), der lange Text ist darin schlecht lesbar */
+    const anzahl = heroEl.classList.contains('festtage') ? farben.length - 1 : farben.length;
+    const wahl = farben[idx >= 0 && idx < anzahl ? idx : Math.floor(Math.random() * anzahl)];
     heroEl.style.setProperty('--schlauch-basis', wahl.basis);
     heroEl.style.setProperty('--schlauch-fuell', wahl.fuell);
     heroEl.style.setProperty('--schlauch-tief', wahl.tief);

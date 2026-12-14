@@ -292,6 +292,15 @@
   /* Schlagzeilen-Farben folgen dem Schlauch-Farbschema (Zufall pro Besuch) */
   .hero h1 span:not(.sicherheit) b{color:var(--zeilen-farbe,#fff)}
   .hero h1 span.sicherheit b{color:var(--sicherheit-farbe,var(--rot-hell))}
+  /* Weihnachtsgruß: drei Schriftgrößen, Farben wie oben je nach Lichtfarbe */
+  .hero h1.weihnacht,.hero.festtage h1:not(.weihnacht){display:none}
+  .hero.festtage:not(.neujahr) h1.weihnacht:not(.neujahrsgruss),.hero.festtage.neujahr h1.neujahrsgruss{display:block}
+  .hero h1.weihnacht .klein{font-size:clamp(1.3rem,min(3.6vw,4.4vh),2.7rem)}
+  .hero h1.weihnacht .gross{font-size:clamp(1.9rem,min(6.4vw,7.6vh),4.8rem)}
+  .hero h1.weihnacht .sicherheit{font-size:clamp(1.2rem,min(2.9vw,3.6vh),2.2rem);max-width:30ch;margin-top:.35em;text-wrap:balance}
+  .hero h1.weihnacht .jahr{font-style:inherit;color:var(--zeilen-farbe,#fff)}
+  .hero h1.neujahrsgruss .sicherheit{font-size:clamp(1.9rem,min(6.4vw,7.6vh),4.8rem);max-width:none;margin-top:0}
+  body.los .hero h1.weihnacht span:nth-child(4) b{animation-delay:.42s}
   @keyframes aufstieg{to{transform:translateY(0)}}
   .hero .sub,.hero .cta{opacity:0;transform:translateY(20px)}
   body.los .hero .sub{animation:sanft .7s ease .5s forwards}

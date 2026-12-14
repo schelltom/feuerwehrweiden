@@ -1,0 +1,172 @@
+---
+/* Weihnachtliches Schneetreiben im Titelbild: läuft nur, wenn die Hero-Sektion
+   die Klasse "festtage" trägt (Zeitraum siehe Hero.astro). */
+---
+
+<div class="schneetreiben" aria-hidden="true"></div>
+
+{/* Gimmick: Schneemann mit Feuerwehrhelm, "löscht" mit Schnee und spricht beim Antippen */}
+<button class="schneemann" type="button" aria-label="Weihnachtsgruß vom Feuerwehr-Schneemann">
+  <span class="blase" role="status"></span>
+  <svg viewBox="0 0 190 150">
+    <g stroke="#7B4A22" stroke-width="3.5" stroke-linecap="round" fill="none">
+      <path d="M113 82 90 92M157 80l21-18M171 68l9 2"></path>
+    </g>
+    <g fill="#fff">
+      <circle cx="135" cy="116" r="31"></circle><circle cx="135" cy="76" r="23"></circle><circle cx="135" cy="45" r="19"></circle>
+    </g>
+    <g fill="#14161C">
+      <circle cx="128" cy="43" r="2.6"></circle><circle cx="141" cy="43" r="2.6"></circle>
+      <circle cx="135" cy="72" r="2.8"></circle><circle cx="135" cy="84" r="2.8"></circle><circle cx="135" cy="107" r="2.8"></circle>
+    </g>
+    <path fill="#FF8A1F" d="m134 48-17 5 17 3z"></path>
+    <path fill="none" stroke="#14161C" stroke-width="2" stroke-linecap="round" d="M129 57q6 4 12 0"></path>
+    <path fill="#E3342F" d="M117 59q18 8 36 0l1 7q-19 8-38 0zM147 66l9 20-9 2-6-21z"></path>
+    <path fill="#F2FF00" d="M113 34c0-17 10-26 22-26s22 9 22 26z"></path>
+    <path fill="#C9CDD6" d="M132 8h6v17h-6z"></path>
+    <path fill="#D8CE00" d="M109 32h52v5h-52z"></path>
+    <path fill="none" stroke="#E3342F" stroke-width="6" stroke-linecap="round" d="M88 90q22 14 30 30t46 24"></path>
+    <path fill="#C9CDD6" d="m92 86-22-8-2 7 20 10z"></path>
+    <g class="strahl" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round">
+      <path d="M66 80Q34 66 10 108"></path><path d="M66 80Q40 80 26 118"></path>
+    </g>
+  </svg>
+</button>
+
+<script>
+  const hero = document.querySelector<HTMLElement>('.hero.festtage');
+
+  const mann = hero?.querySelector<HTMLButtonElement>('.schneemann');
+  if (mann) {
+    /* ab dem 1.1. (Klasse "neujahr") passen Weihnachten und Rutsch nicht mehr */
+    const neujahr = hero!.classList.contains('neujahr');
+    const sprueche = neujahr
+      ? [
+          'Gutes neues Jahr! 🍀',
+          'Feuerwerksreste erst abgekühlt entsorgen! 🎆',
+          'Rauchmelder schon getestet? 🚨',
+          'Im Notfall: 112 – auch im neuen Jahr!',
+          'Vorsatz: Mitmachen bei der Feuerwehr! 🚒',
+        ]
+      : [
+      'Frohe Weihnachten! 🎄',
+      'Kerzen nie unbeaufsichtigt lassen! 🕯️',
+      'Rauchmelder schon getestet? 🚨',
+      'Im Notfall: 112 – auch an Heiligabend!',
+      'Guten Rutsch – aber bitte nicht wörtlich! ⛸️',
+      'Wasser marsch? Heute Schnee marsch! ❄️',
+        ];
+    const blase = mann.querySelector<HTMLElement>('.blase')!;
+    let nr = 0;
+    let takt: ReturnType<typeof setInterval>;
+    let weg: ReturnType<typeof setTimeout>;
+    const sprich = () => {
+      blase.textContent = sprueche[nr++ % sprueche.length];
+      mann.classList.remove('wackelt');
+      void mann.offsetWidth; // Animation neu starten
+      mann.classList.add('wackelt', 'spricht');
+      clearTimeout(weg);
+      weg = setTimeout(() => mann.classList.remove('spricht'), 3000);
+    };
+    /* spricht von selbst: erstmals nach 5 s, dann alle 20 s etwas Neues, je 3 s sichtbar;
+       Antippen blättert sofort weiter */
+    const start = () => {
+      clearInterval(takt);
+      takt = setInterval(sprich, 20000);
+    };
+    setTimeout(() => {
+      sprich();
+      start();
+    }, 5000);
+    mann.addEventListener('click', () => {
+      sprich();
+      start();
+    });
+  }
+  const feld = hero?.querySelector<HTMLElement>('.schneetreiben');
+
+  const svg = (inhalt: string, box = '0 0 48 48') => `<svg viewBox="${box}">${inhalt}</svg>`;
+
+  const flocke = svg(
+    `<g stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none">${[0, 60, 120]
+      .map((w) => `<path transform="rotate(${w} 24 24)" d="M24 4V44M18 9l6 6 6-6M18 39l6-6 6 6"/>`)
+      .join('')}</g>`,
+  );
+  const baum = svg(
+    `<path fill="#1F9D55" d="M24 6 35 20h-6l10 12h-7l10 11H6l10-11H9l10-12h-6z"/>
+     <path fill="#8A5A2B" d="M21 43h6v5h-6z"/>
+     <path fill="#FFD43B" d="m24 0 2 4 4 .5-3 3 .8 4.300L24 9.800l-3.800 2 .8-4.300-3-3 4-.5z"/>
+     <g fill="#FF3B30"><circle cx="20" cy="22" r="2.500"/><circle cx="29" cy="30" r="2.500"/><circle cx="17" cy="37" r="2.500"/></g>
+     <g fill="#FFD43B"><circle cx="28" cy="18" r="2"/><circle cx="19" cy="30" r="2"/><circle cx="31" cy="39" r="2"/></g>`,
+  );
+  /* Rollschlauch mit Kupplung */
+  const schlauch = svg(
+    `<g fill="none" stroke="#E3342F" stroke-width="5"><circle cx="22" cy="22" r="18"/><circle cx="22" cy="22" r="11"/><circle cx="22" cy="22" r="4"/><path d="M22 40h16"/></g>
+     <path fill="#C9CDD6" d="M36 35h7v10h-7zM43 37h4v6h-4z"/>`,
+  );
+  const helm = svg(
+    `<path fill="#F2FF00" d="M7 32c0-14 8-23 18-23s17 9 17 21v4H7z"/>
+     <path fill="#C9CDD6" d="M22 9h6v13h-6z"/>
+     <path fill="#2B2F38" d="M24 24h18v7c-7 3-13 3-18 0z"/>
+     <path fill="#D8CE00" d="M3 33h42v5H3z"/>`,
+  );
+  const loescher = svg(
+    `<rect x="14" y="14" width="20" height="32" rx="7" fill="#E3342F"/>
+     <path fill="#C9CDD6" d="M20 7h8v8h-8z"/>
+     <path fill="none" stroke="#2B2F38" stroke-width="3.500" stroke-linecap="round" d="M28 9h10M20 10c-10 0-12 8-11 18"/>
+     <path fill="#fff" d="M18 24h12v9H18z"/>`,
+  );
+
+  if (feld && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const zufall = (a: number, b: number) => a + Math.random() * (b - a);
+    const schmal = innerWidth < 700;
+
+    const teil = (klasse: string, bild: string, stil: Record<string, string>) => {
+      const el = document.createElement('span');
+      el.className = klasse;
+      el.innerHTML = `<i>${bild}</i>`;
+      Object.entries(stil).forEach(([k, v]) => el.style.setProperty(k, v));
+      feld.appendChild(el);
+    };
+
+    /* Fallendes: gleichmäßig über die Breite verteilt, negative Verzögerung = sofort im Bild */
+    const fallend = (bild: string, anzahl: number, min: number, max: number, deckung: number) => {
+      for (let i = 0; i < anzahl; i++) {
+        const dauer = zufall(22, 40);
+        teil('faellt', bild, {
+          left: `${((i + Math.random()) / anzahl) * 100}%`,
+          width: `${zufall(min, max)}px`,
+          opacity: `${zufall(deckung - 0.2, deckung)}`,
+          '--dauer': `${dauer}s`,
+          '--start': `${-zufall(0, dauer)}s`,
+          '--drift': `${zufall(-70, 70)}px`,
+          '--dreh': `${zufall(-200, 200)}deg`,
+        });
+      }
+    };
+
+    const n = schmal ? 0.5 : 1;
+    fallend(flocke, Math.round(26 * n), 8, 22, 0.9);
+    [baum, schlauch, helm, loescher].forEach((b) => fallend(b, Math.round(2 * n), 24, 42, 0.9));
+  }
+</script>
+
+<style is:global>
+  .hero .schneetreiben{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none}
+  .schneetreiben span{position:absolute;display:block}
+  .schneetreiben i,.schneetreiben svg{display:block;width:100%;height:auto}
+  .schneetreiben .faellt{top:0;height:100%;animation:schneefall var(--dauer) linear var(--start) infinite}
+  .schneetreiben .faellt i{animation:schneetanz var(--dauer) ease-in-out var(--start) infinite}
+  .hero .schneemann{display:none;position:absolute;z-index:3;right:clamp(6px,2vw,28px);top:calc(min(100%,100svh) - clamp(150px,13vw,190px));width:clamp(110px,13vw,180px);padding:0;border:0;background:none;cursor:pointer;filter:drop-shadow(0 6px 14px rgba(0,0,0,.5))}
+  .hero.festtage .schneemann{display:block}
+  .schneemann svg{display:block;width:100%;height:auto;transform-origin:70% 100%}
+  .schneemann.wackelt svg{animation:wackeln .6s ease}
+  .schneemann .strahl{stroke-dasharray:1 11;animation:spritzen .7s linear infinite}
+  .schneemann .blase{position:absolute;right:0;bottom:100%;width:max-content;max-width:210px;padding:8px 12px;border-radius:14px 14px 2px 14px;background:#fff;color:#14161C;font:600 .85rem/1.35 system-ui,sans-serif;text-align:left;opacity:0;transform:translateY(6px);transition:.25s;pointer-events:none}
+  .schneemann.spricht .blase{opacity:1;transform:none}
+  @keyframes wackeln{25%{transform:rotate(-7deg)}60%{transform:rotate(5deg)}}
+  @keyframes spritzen{to{stroke-dashoffset:-12}}
+  @media (prefers-reduced-motion:reduce){.schneemann svg,.schneemann .strahl{animation:none!important}}
+  @keyframes schneefall{from{transform:translateY(-60px)}to{transform:translateY(100%)}}
+  @keyframes schneetanz{50%{transform:translateX(var(--drift)) rotate(calc(var(--dreh) / 2))}100%{transform:rotate(var(--dreh))}}
+</style>
