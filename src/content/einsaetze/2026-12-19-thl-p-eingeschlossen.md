@@ -1,6 +1,6 @@
 ---
-wann: 2026-12-19T17:10
-stichwort: THL P EINGESCHLOSSEN
+wann: 2026-12-19T17:36
+stichwort: B BMA
 details: ""
 anzahl: 1
 ---
