@@ -1,4 +1,0 @@
----
-name: "FF Pirk"
-email: ""
----
