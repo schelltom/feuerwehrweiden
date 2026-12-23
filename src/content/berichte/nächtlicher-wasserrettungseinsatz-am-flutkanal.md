@@ -7,6 +7,11 @@ veroeffentlicht: 2026-12-24T00:19
 ressort: Einsatzdienst
 titelbild: /bilder/berichte/2026/nächtlicher-wasserrettungseinsatz-am-flutkanal/a81899c4-b3d9-4515-ab06-93f757448d2d.jpeg
 titelbildEinpassen: false
+galerie:
+  - bild: /bilder/berichte/2026/nächtlicher-wasserrettungseinsatz-am-flutkanal/d70c0bd3-796a-4672-b237-516a180f87fc.jpeg
+  - bild: /bilder/berichte/2026/nächtlicher-wasserrettungseinsatz-am-flutkanal/25aab3fd-82d0-4236-9ab0-24f613c056c9.jpeg
+  - bild: /bilder/berichte/2026/nächtlicher-wasserrettungseinsatz-am-flutkanal/7169c70f-347f-4951-9cad-48e5e76eafe9.jpeg
+  - bild: /bilder/berichte/2026/nächtlicher-wasserrettungseinsatz-am-flutkanal/8a366155-cbfd-44c2-a106-3009cfa1f689.jpeg
 ---
 Am 23.12. um 22:15 Uhr wurden wir erneut mit dem Einsatzstichwort „THL Wasser – Wasserrettung / Person in Wassernot“ zum Flutkanal auf Höhe des Umspannwerks alarmiert.
 
