@@ -15,7 +15,7 @@ galerie:
   - bild: /bilder/berichte/2026/nächtlicher-einsatz-am-flutkanal/img_9796.jpeg
   - bild: /bilder/berichte/2026/nächtlicher-einsatz-am-flutkanal/img_9798.jpeg
 ---
-Am Mittwoch, den23.12 um 22:15 Uhr wurden wir erneut mit dem Einsatzstichwort „THL Wasser – Wasserrettung / Person in Wassernot“ zum Flutkanal auf Höhe des Umspannwerks alarmiert.
+Am Mittwoch, den 23.12 um 22:15 Uhr wurden wir erneut mit dem Einsatzstichwort „THL Wasser – Wasserrettung / Person in Wassernot“ zum Flutkanal auf Höhe des Umspannwerks alarmiert.
 
 Bereits kurze Zeit nach der Alarmierung rückten sechs Fahrzeuge der Hauptfeuerwache mit insgesamt 24 Einsatzkräften zur Einsatzstelle aus.
 
