@@ -12,10 +12,12 @@ galerie:
   - bild: /bilder/berichte/2026/nächtlicher-wasserrettungseinsatz-am-flutkanal/25aab3fd-82d0-4236-9ab0-24f613c056c9.jpeg
   - bild: /bilder/berichte/2026/nächtlicher-wasserrettungseinsatz-am-flutkanal/7169c70f-347f-4951-9cad-48e5e76eafe9.jpeg
   - bild: /bilder/berichte/2026/nächtlicher-wasserrettungseinsatz-am-flutkanal/8a366155-cbfd-44c2-a106-3009cfa1f689.jpeg
+  - bild: /bilder/berichte/2026/nächtlicher-einsatz-am-flutkanal/img_9796.jpeg
+  - bild: /bilder/berichte/2026/nächtlicher-einsatz-am-flutkanal/img_9798.jpeg
 ---
 Am 23.12. um 22:15 Uhr wurden wir erneut mit dem Einsatzstichwort „THL Wasser – Wasserrettung / Person in Wassernot“ zum Flutkanal auf Höhe des Umspannwerks alarmiert.
 
-Bereits kurze Zeit nach der Alarmierung rückten sechs Fahrzeuge der Hauptfeuerwache mit insgesamt 21 Einsatzkräften zur Einsatzstelle aus.
+Bereits kurze Zeit nach der Alarmierung rückten sechs Fahrzeuge der Hauptfeuerwache mit insgesamt 24 Einsatzkräften zur Einsatzstelle aus.
 
 Vor Ort stellte sich folgende Lage dar: Ein Pkw mit drei Insassen war in das Gewässer geraten und etwa in der Mitte des Flutkanals zum Stillstand gekommen. Alle drei Personen befanden sich auf dem Dach des Fahrzeugs und warteten dort auf ihre Rettung.
 
