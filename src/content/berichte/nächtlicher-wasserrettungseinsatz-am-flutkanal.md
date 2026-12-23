@@ -1,5 +1,5 @@
 ---
-titel: Nächtlicher Wasserrettungseinsatz am Flutkanal
+titel: Nächtlicher Einsatz am Flutkanal
 datum: 2026-12-24
 entwurf: true
 keinPush: false
