@@ -1,9 +1,9 @@
 ---
 titel: Nächtlicher Einsatz am Flutkanal
 datum: 2026-12-24
-entwurf: true
+entwurf: false
 keinPush: false
-veroeffentlicht: 2026-12-24T00:19
+veroeffentlicht: 2026-12-24T00:44
 ressort: Einsatzdienst
 titelbild: /bilder/berichte/2026/nächtlicher-wasserrettungseinsatz-am-flutkanal/a81899c4-b3d9-4515-ab06-93f757448d2d.jpeg
 titelbildEinpassen: false
