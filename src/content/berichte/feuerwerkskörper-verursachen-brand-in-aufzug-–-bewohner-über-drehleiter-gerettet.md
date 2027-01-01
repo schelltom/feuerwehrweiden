@@ -6,7 +6,12 @@ entwurf: true
 keinPush: false
 veroeffentlicht: 2027-01-01T07:02
 ressort: Einsatzdienst
+titelbild: /bilder/berichte/2026/feuerwerkskörper-verursachen-brand-in-aufzug-–-bewohner-über-drehleiter-gerettet/img_9866.jpeg
 titelbildEinpassen: false
+galerie:
+  - bild: /bilder/berichte/2026/feuerwerkskörper-verursachen-brand-in-aufzug-–-bewohner-über-drehleiter-gerettet/img_9865.jpeg
+  - bild: /bilder/berichte/2026/feuerwerkskörper-verursachen-brand-in-aufzug-–-bewohner-über-drehleiter-gerettet/img_9864.jpeg
+  - bild: /bilder/berichte/2026/feuerwerkskörper-verursachen-brand-in-aufzug-–-bewohner-über-drehleiter-gerettet/img_9860.jpeg
 ---
 Während vielerorts am 31. Dezember bereits die Vorbereitungen für den Jahreswechsel liefen, wurden unsere Einsatzkräfte um 20:29 Uhr durch die Integrierte Leitstelle mit dem Einsatzstichwort „B3 – Person, Rauchentwicklung im Gebäude“ alarmiert.
 
