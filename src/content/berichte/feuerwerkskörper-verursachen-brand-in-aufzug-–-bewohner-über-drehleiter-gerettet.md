@@ -2,7 +2,7 @@
 titel: Feuerwerkskörper verursachen Brand in Aufzug – Bewohner über Drehleiter
   gerettet
 datum: 2027-01-01
-entwurf: true
+entwurf: false
 keinPush: false
 veroeffentlicht: 2027-01-01T15:26
 ressort: Einsatzdienst
