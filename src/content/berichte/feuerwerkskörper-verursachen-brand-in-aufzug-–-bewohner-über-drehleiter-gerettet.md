@@ -23,9 +23,11 @@ Vor Ort stellte sich heraus, dass in einem Aufzug eines Mehrfamilienhauses Feuer
 
 Um die Lage strukturiert abzuarbeiten, wurde der Einsatz in zwei Einsatzabschnitte unterteilt.
 
-**Einsatzabschnitt 1 – Menschenrettung über die Drehleiter**
+**Einsatzabschnitt 1 – Menschenrettung und Gebäudekontrolle über die Drehleiter**
 
-Auf der Straßenseite des Gebäudes wurde die Menschenrettung über die Drehleiter durchgeführt. Aufgrund der starken Verrauchung des Treppenhauses war eine Rettung über den regulären Treppenraum nicht möglich.
+Auf der Straßenseite des Gebäudes wurde die Drehleiter zur Menschenrettung und zur Kontrolle des Gebäudes eingesetzt. Aufgrund der starken Verrauchung konnten insgesamt **fünf Personen aus den oberen Stockwerken mithilfe der Drehleiter gerettet und in Sicherheit gebracht werden.**
+
+Zusätzlich kontrollierten die Einsatzkräfte von der Drehleiter aus die Wohnungen von außen sowie den Dachbereich, um mögliche weitere Gefahren und eine Ausbreitung des Brandes frühzeitig erkennen zu können.
 
 **Insgesamt konnten fünf Personen mithilfe der Drehleiter aus den oberen Stockwerken gerettet und in Sicherheit gebracht werden.**
 
