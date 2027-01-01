@@ -2,9 +2,9 @@
 titel: Feuerwerkskörper verursachen Brand in Aufzug – Bewohner über Drehleiter
   gerettet
 datum: 2027-01-01
-entwurf: false
+entwurf: true
 keinPush: false
-veroeffentlicht: 2027-01-01T15:09
+veroeffentlicht: 2027-01-01T14:58
 ressort: Einsatzdienst
 titelbild: /bilder/berichte/2026/feuerwerkskörper-verursachen-brand-in-aufzug-–-bewohner-über-drehleiter-gerettet/img_9866.jpeg
 titelbildEinpassen: false
@@ -12,6 +12,7 @@ galerie:
   - bild: /bilder/berichte/2026/feuerwerkskörper-verursachen-brand-in-aufzug-–-bewohner-über-drehleiter-gerettet/img_9865.jpeg
   - bild: /bilder/berichte/2026/feuerwerkskörper-verursachen-brand-in-aufzug-–-bewohner-über-drehleiter-gerettet/img_9864.jpeg
   - bild: /bilder/berichte/2026/feuerwerkskörper-verursachen-brand-in-aufzug-–-bewohner-über-drehleiter-gerettet/img_9860.jpeg
+  - bild: /bilder/berichte/2026/feuerwerkskörper-verursachen-brand-in-aufzug-–-bewohner-über-drehleiter-gerettet/img_9867.jpeg
 ---
 **Brandeinsatz am 31. Dezember – Fünf Personen über die Drehleiter gerettet**
 
@@ -25,7 +26,7 @@ Um die Lage strukturiert abzuarbeiten, wurde der Einsatz in zwei Einsatzabschnit
 
 **Einsatzabschnitt 1 – Menschenrettung und Gebäudekontrolle über die Drehleiter**
 
-Auf der Straßenseite des Gebäudes wurde die Drehleiter zur Menschenrettung und zur Kontrolle des Gebäudes eingesetzt. Aufgrund der starken Verrauchung konnten insgesamt **fünf Personen aus den oberen Stockwerken mithilfe der Drehleiter gerettet und in Sicherheit gebracht werden.**
+Auf der Straßenseite des Gebäudes wurde die Drehleiter zur Menschenrettung und zur Kontrolle des Gebäudes eingesetzt. Aufgrund der starken Verrauchung konnten insgesamt fünf Personen aus den oberen Stockwerken mithilfe der Drehleiter gerettet und in Sicherheit gebracht werden.
 
 Zusätzlich kontrollierten die Einsatzkräfte von der Drehleiter aus die Wohnungen von außen sowie den Dachbereich, um mögliche weitere Gefahren und eine Ausbreitung des Brandes frühzeitig erkennen zu können.
 
