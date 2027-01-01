@@ -29,8 +29,6 @@ Auf der Straßenseite des Gebäudes wurde die Drehleiter zur Menschenrettung und
 
 Zusätzlich kontrollierten die Einsatzkräfte von der Drehleiter aus die Wohnungen von außen sowie den Dachbereich, um mögliche weitere Gefahren und eine Ausbreitung des Brandes frühzeitig erkennen zu können.
 
-**Insgesamt konnten fünf Personen mithilfe der Drehleiter aus den oberen Stockwerken gerettet und in Sicherheit gebracht werden.**
-
 **Einsatzabschnitt 2 – Brandbekämpfung**
 
 Parallel zur Menschenrettung gingen Einsatzkräfte unter schwerem Atemschutz in das stark verrauchte Treppenhaus vor und leiteten die Brandbekämpfung im Bereich des Aufzugs ein.
