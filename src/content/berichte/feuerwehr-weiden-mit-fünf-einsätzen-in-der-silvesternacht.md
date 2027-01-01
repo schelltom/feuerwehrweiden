@@ -1,9 +1,9 @@
 ---
 titel: Feuerwehr Weiden mit fünf Einsätzen in der Silvesternacht
 datum: 2027-01-01
-entwurf: true
+entwurf: false
 keinPush: false
-veroeffentlicht: 2027-01-01T16:09
+veroeffentlicht: 2027-01-01T16:12
 ressort: Einsatzdienst
 titelbild: /bilder/berichte/2026/feuerwehr-weiden-mit-fünf-einsätzen-in-der-silvesternacht/8cb5e5b3-338e-4a98-b572-58de19bda941.jpeg
 titelbildEinpassen: false
