@@ -1,9 +1,9 @@
 ---
 titel: Einsatzstatistik 2026
 datum: 2027-01-02
-entwurf: true
+entwurf: false
 keinPush: false
-veroeffentlicht: 2027-01-02T12:39
+veroeffentlicht: 2027-01-02T12:50
 ressort: Einsatzdienst
 titelbild: /bilder/berichte/2026/einsatzstatistik-2026/40ac9e60-9a77-46cf-a46c-21baa695740b.png
 titelbildEinpassen: false
