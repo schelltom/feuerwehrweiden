@@ -3,8 +3,8 @@ titel: Einsatzstatistik 2026
 datum: 2027-01-02
 entwurf: true
 keinPush: false
-veroeffentlicht: 2027-01-02T12:32
-ressort: Feuerwehr
+veroeffentlicht: 2027-01-02T12:39
+ressort: Einsatzdienst
 titelbild: /bilder/berichte/2026/8f36567d-33d2-4c11-9c60-202d417969de.png
 titelbildEinpassen: false
 kurz: ""
