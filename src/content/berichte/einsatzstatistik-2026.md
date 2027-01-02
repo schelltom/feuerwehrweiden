@@ -5,7 +5,7 @@ entwurf: true
 keinPush: false
 veroeffentlicht: 2027-01-02T12:39
 ressort: Einsatzdienst
-titelbild: /bilder/berichte/2026/8f36567d-33d2-4c11-9c60-202d417969de.png
+titelbild: /bilder/berichte/2026/einsatzstatistik-2026/40ac9e60-9a77-46cf-a46c-21baa695740b.png
 titelbildEinpassen: false
 kurz: ""
 ---
