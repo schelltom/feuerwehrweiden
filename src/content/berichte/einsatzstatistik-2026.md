@@ -9,4 +9,6 @@ titelbild: /bilder/berichte/2026/8f36567d-33d2-4c11-9c60-202d417969de.png
 titelbildEinpassen: false
 kurz: ""
 ---
-*810 Einsätze. 365 Tage Einsatzbereitschaft. Immer da, wenn Hilfe gebraucht wird.*
+810 Einsätze. 365 Tage Einsatzbereitschaft. Immer da, wenn Hilfe gebraucht wird.
+
+Ein großes Dankeschön an alle unsere Einsatzkräfte für ihren unermüdlichen Einsatz!
